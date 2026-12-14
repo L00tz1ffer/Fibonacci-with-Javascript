@@ -1,8 +1,16 @@
 export { default as BigInteger } from "./numbers/BigInteger.js";
+export { default as Rational } from "./numbers/Rational.js";
+export { default as Complex } from "./numbers/Complex.js";
 export { default as CalculationEngine } from "./core/CalculationEngine.js";
 export { default as Algebra } from "./core/Algebra.js";
 export { default as Fibonacci } from "./algorithms/Fibonacci.js";
 export { default as Collatz } from "./algorithms/Collatz.js";
+export { default as Factorial } from "./algorithms/Factorial.js";
+export { default as Euclidean } from "./algorithms/Euclidean.js";
+export { default as PrimeNumbers } from "./algorithms/PrimeNumbers.js";
+export { default as Vector } from "./structures/Vector.js";
+export { default as Matrix } from "./structures/Matrix.js";
+export { default as Polynomial } from "./structures/Polynomial.js";
 export { default as Tokenizer } from "./expressions/Tokenizer.js";
 export { default as ExpressionEvaluator } from "./expressions/ExpressionEvaluator.js";
 export { default as BenchmarkRunner } from "./benchmarks/BenchmarkRunner.js";
