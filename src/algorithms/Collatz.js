@@ -9,7 +9,7 @@ export default class Collatz {
     if (this.engine.compare(n, 0) <= 0) throw new RangeError("Collatz start must be a positive integer");
     let steps = 0;
     yield n;
-    while (!this.engine.compare(n, 1) === 0) {
+    while (this.engine.compare(n, 1) !== 0) {
       if (steps++ >= maxSteps) throw new RangeError("Collatz maxSteps reached");
       if (this.engine.isEven(n)) n = this.engine.divide(n, 2);
       else n = this.engine.add(this.engine.multiply(n, 3), 1);
